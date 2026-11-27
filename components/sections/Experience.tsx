@@ -5,7 +5,7 @@ const experiences = [
   {
     type: "experience",
     role: "Full-Stack Developer",
-    company: "Company Name",
+    company: "StarTech",
     period: "2025 — Present",
     description:
       "Working on modern web applications, building responsive user interfaces, and developing backend functionality.",
