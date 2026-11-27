@@ -1,26 +1,68 @@
+
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #0b0f0e;
+  --surface: #111816;
+  --foreground: #e5ede8;
+  --muted: #89958e;
+  --accent: #39ff88;
+  --border: #25312b;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-inter);
+  --font-mono: var(--font-jetbrains-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-inter), sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: #39ff88;
+  color: #0b0f0e;
+}
+
+.container-width {
+  width: min(1120px, calc(100% - 40px));
+  margin-inline: auto;
+}
+
+.section-padding {
+  padding-block: 100px;
+}
+
+.terminal-font {
+  font-family: var(--font-jetbrains-mono), monospace;
+}
+
+.terminal-panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.terminal-glow {
+  box-shadow: 0 0 30px rgba(57, 255, 136, 0.07);
+}
+
+@media (max-width: 640px) {
+  .section-padding {
+    padding-block: 64px;
+  }
 }
