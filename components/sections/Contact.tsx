@@ -20,13 +20,39 @@ export default function Contact() {
     setFormData({ ...formData, [e.target.name]: e.target.value });
   };
 
-  const handleSubmit = async (e: React.SubmitEvent<HTMLFormElement>) => {
-    e.preventDefault();
+  
+const handleSubmit = async (e: React.SubmitEvent<HTMLFormElement>) => {
+  e.preventDefault();
+  setStatus("loading");
 
-    // We'll connect the API in the next step.
+  try {
+    const response = await fetch("/api/contact", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify(formData),
+    });
+
+    const result = await response.json();
+
+    if (!response.ok) {
+      throw new Error(result.error || "Failed to send message.");
+    }
+
     setStatus("success");
-    setFormData({ name: "", email: "", subject: "", message: "" });
-  };
+    setFormData({
+      name: "",
+      email: "",
+      subject: "",
+      message: "",
+    });
+  } catch (error) {
+    console.error("Contact form submission failed:", error);
+    setStatus("error");
+  }
+};
+
 
   return (
     <section id="contact" className="section-padding">
@@ -58,7 +84,7 @@ export default function Contact() {
                   <div>
                     <p className="font-mono text-xs text-[#89958e]">EMAIL</p>
                     <a
-                      href="mailto:your.email@example.com"
+                      href="mailto:aabidh351@gmail.com"
                       className="mt-1 text-sm text-[#e5ede8] hover:text-[#39ff88]"
                     >
                       aabidh351@gmail.com
@@ -168,15 +194,17 @@ export default function Contact() {
                   MESSAGE
                 </label>
                 <textarea
-                  id="message"
-                  name="message"
-                  value={formData.message}
-                  onChange={handleChange}
-                  required
-                  rows={5}
-                  className="w-full resize-none rounded-lg border border-[#25312b] bg-[#0b0f0e] px-4 py-3 text-sm text-[#e5ede8] outline-none transition-colors focus:border-[#39ff88]"
-                  placeholder="Write your message here..."
-                />
+  id="message"
+  name="message"
+  value={formData.message}
+  onChange={handleChange}
+  required
+  minLength={10}
+  maxLength={5000}
+  rows={5}
+  className="w-full resize-none rounded-lg border border-[#25312b] bg-[#0b0f0e] px-4 py-3 text-sm text-[#e5ede8] outline-none transition-colors focus:border-[#39ff88]"
+  placeholder="Write your message here (at least 10 characters)..."
+/>
               </div>
 
               <button

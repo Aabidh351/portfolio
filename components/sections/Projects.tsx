@@ -105,7 +105,7 @@ export default function Projects() {
           </h2>
 
           <p className="mt-3 max-w-xl leading-7 text-[#89958e]">
-            A collection of projects I've built while learning,
+            A collection of projects I&apos;ve built while learning,
             experimenting, and solving real-world problems.
           </p>
         </div>

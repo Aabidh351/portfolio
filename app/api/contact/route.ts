@@ -28,11 +28,16 @@ export async function POST(request: Request) {
     const result = contactSchema.safeParse(body);
 
     if (!result.success) {
-      return NextResponse.json(
-        { error: "Please check your form information and try again." },
-        { status: 400 }
-      );
-    }
+  console.log("Validation errors:", result.error.flatten());
+
+  return NextResponse.json(
+    {
+      error: "Validation failed.",
+      details: result.error.flatten(),
+    },
+    { status: 400 }
+  );
+}
 
     const { name, email, subject, message } = result.data;
     const resend = new Resend(apiKey);

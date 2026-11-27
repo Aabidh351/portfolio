@@ -65,7 +65,7 @@ export default function Experience() {
               <article key={index} className="relative">
 
                 {/* Timeline icon */}
-                <div className="absolute -left-[49px] flex h-9 w-9 items-center justify-center rounded-full border border-[#39ff88]/40 bg-[#111816]">
+                <div className="absolute -left-12.25 flex h-9 w-9 items-center justify-center rounded-full border border-[#39ff88]/40 bg-[#111816]">
                   <Icon size={17} className="text-[#39ff88]" />
                 </div>
 
