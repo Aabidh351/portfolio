@@ -17,11 +17,67 @@ const jetbrainsMono = JetBrains_Mono({
   display: "swap",
 });
 
+
 export const metadata: Metadata = {
-  title: "Aabid H. | Full-Stack Developer",
+  metadataBase: new URL("https://no-one-weld.vercel.app"),
+
+  title: {
+    default: "Aabid H. | Full-Stack Developer",
+    template: "%s | Aabid H.",
+  },
+
   description:
-    "Full-Stack Developer building modern web applications with React, Next.js and Node.js.",
+    "I'm Aabid H., a Full-Stack Developer from Chattogram, Bangladesh. I build modern, responsive web applications using React, Next.js, TypeScript, and Node.js.",
+
+  keywords: [
+    "Aabid H.",
+    "Full-Stack Developer",
+    "Web Developer",
+    "React Developer",
+    "Next.js Developer",
+    "TypeScript Developer",
+    "Bangladesh Developer",
+  ],
+
+  authors: [{ name: "Aabid H." }],
+  creator: "Aabid H.",
+
+  openGraph: {
+    title: "Aabid H. | Full-Stack Developer",
+    description:
+      "Explore my portfolio, projects, skills, and experience as a Full-Stack Developer.",
+    url: "/",
+    siteName: "Aabid H. Portfolio",
+    locale: "en_US",
+    type: "website",
+    images: [
+      {
+        url: "/images/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Aabidh - Full-Stack Developer",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "Aabid H. | Full-Stack Developer",
+    description:
+      "Explore my portfolio, projects, and skills as a Full-Stack Developer.",
+    images: ["/images/og-image.png"],
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+    },
+  },
 };
+
 
 export default function RootLayout({
   children,
