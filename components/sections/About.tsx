@@ -9,7 +9,7 @@ export default function About() {
             01 / ABOUT ME
           </p>
 
-          <h2 className="mt-3 text-3xl font-bold text-[#e5ede8]">
+          <h2 className="my-3 text-3xl font-bold text-[#e5ede8]">
             Who am I?
           </h2>
         </div>

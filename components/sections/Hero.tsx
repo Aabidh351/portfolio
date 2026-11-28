@@ -10,7 +10,7 @@ export default function Hero() {
   return (
     <section
       id="home"
-      className="flex min-h-screen items-center pt-24 pb-16"
+      className="flex min-h-screen items-center pt-24 md:pb-16"
     >
       <div className="container-width grid items-center gap-14 lg:grid-cols-2">
 
@@ -62,7 +62,7 @@ export default function Hero() {
             </a>
           </div>
 
-          <div className="flex items-center gap-5">
+          <div className="flex items-center gap-5 mt-2">
   <a
     href="https://github.com/YOUR_USERNAME"
     target="_blank"
