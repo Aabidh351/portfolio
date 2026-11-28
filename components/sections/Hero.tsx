@@ -64,7 +64,7 @@ export default function Hero() {
 
           <div className="flex items-center gap-5 mt-2">
   <a
-    href="https://github.com/YOUR_USERNAME"
+    href="https://github.com/aabidh351"
     target="_blank"
     rel="noopener noreferrer"
     className="text-sm font-mono text-gray-400 hover:text-[#39ff88] transition-colors"
@@ -73,7 +73,7 @@ export default function Hero() {
   </a>
 
   <a
-    href="https://www.linkedin.com/in/YOUR_USERNAME"
+    href="https://www.linkedin.com/in/aabidh351"
     target="_blank"
     rel="noopener noreferrer"
     className="text-sm font-mono text-gray-400 hover:text-[#39ff88] transition-colors"
