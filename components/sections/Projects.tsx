@@ -16,7 +16,7 @@ const projects = [
       "Connects customers with skilled technicians for reliable device and home appliance repairs. Customers can request services, track repair progress, and pay securely after the job is completed.",
     technologies: ["Next.js", "TypeScript", "Tailwind CSS"],
     github: "https://github.com/Aabidh351/fixmate.git",
-    demo: "fixmate-ochre.vercel.app",
+    demo: "https://fixmate-ochre.vercel.app",
   },
   {
     title: "StudioSpace",
@@ -24,7 +24,7 @@ const projects = [
       "A peer-to-peer creative workspace and production studio sharing platform. It connects creators, photographers, filmmakers, podcasters, and other creative professionals with spaces that suit their needs.",
     technologies: ["Nextjs", "Expressjs", "MongoDB"],
     github: "https://github.com/Aabidh351/studio-space.git",
-    demo: "studio-space-eta.vercel.app",
+    demo: "https://studio-space-eta.vercel.app",
   },
   {
     title: "NoOne Anchors",
@@ -32,7 +32,7 @@ const projects = [
       "A website for a ship chandler and marine services company in Chattogram, Bangladesh. It shows what the company supplies, which ports it covers, and lets visitors request a quote for their vessel.",
     technologies: ["Next.js", "TypeScript", "Tailwind CSS"],
     github: "https://github.com/Aabidh351/no-one-anchors.git",
-    demo: "nanchors.vercel.app",
+    demo: "https://nanchors.vercel.app",
   },
   {
     title: "Weather Dashboard",
